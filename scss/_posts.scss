@@ -1,0 +1,76 @@
+.posts {
+  .posts__wrapper {
+    h3 {
+      margin-top: 50px;
+      font-weight: 400;
+      border-bottom: 1px solid #dedede;
+      margin-bottom: 16px;
+      font-size: 20px;
+      letter-spacing: 2px;
+    }
+    .post__header {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      h3 {
+        padding-bottom: 16px;
+      }
+    }
+
+    .post {
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      gap: 20px;
+
+      .posts__right {
+        flex: 50%;
+        width: 500px;
+        height: 300px;
+        background: url("../assets/IMAGE1.png");
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        padding-left: 12px;
+        color: white;
+
+        &-wrapper {
+          h2 {
+            margin-top: 72px;
+            margin-bottom: 15px;
+          }
+        }
+      }
+
+      .posts__left {
+        flex: 50%;
+        width: 500px;
+        height: 300px;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding-left: 12px;
+
+        background: url("../assets/Frame.png");
+
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        color: white;
+        &-wrapper {
+          h2 {
+            margin-top: 72px;
+            margin-bottom: 15px;
+          }
+        }
+      }
+    }
+  }
+}

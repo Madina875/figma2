@@ -1,0 +1,21 @@
+.navbar {
+  position: absolute;
+  width: 100%;
+  .navbar__wrapper {
+    height: 74px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    font-size: x-large;
+    p {
+      font-size: xx-large;
+    }
+    .navbar__lists {
+      display: flex;
+      flex-direction: row;
+      gap: 60px;
+    }
+  }
+}
