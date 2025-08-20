@@ -17,5 +17,11 @@
       flex-direction: row;
       gap: 60px;
     }
+
+    @media (max-width: 800px) {
+      .navbar__lists {
+        display: none;
+      }
+    }
   }
 }

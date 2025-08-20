@@ -34,11 +34,18 @@ footer {
           flex: 70%;
           padding-left: 25px;
         }
+
         button {
           width: 100%;
           height: 100%;
 
           flex: 30%;
+        }
+      }
+      @media (max-width: 500px) {
+        .footer__input {
+          width: 200px;
+          height: 40px;
         }
       }
     }
@@ -70,6 +77,11 @@ footer {
         &:hover {
           filter: brightness(20%);
         }
+      }
+    }
+    @media (max-width: 500px) {
+      .footer__lists {
+        display: none;
       }
     }
   }

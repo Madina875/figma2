@@ -43,4 +43,15 @@
       }
     }
   }
+  @media (max-width: 800px) {
+    .recent__cards {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 500px) {
+    .recent__cards {
+      grid-template-columns: repeat(1, 1fr);
+    }
+  }
 }

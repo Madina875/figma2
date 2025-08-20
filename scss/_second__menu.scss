@@ -7,4 +7,10 @@
     align-items: center;
     color: #768088;
   }
+
+  @media (max-width: 800px) {
+    .menu__wrapper {
+      display: none;
+    }
+  }
 }
